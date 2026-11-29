@@ -13,4 +13,4 @@
 * Git
 * Figma
 
-https://github.com/MaksimVelichko/ono-tebe-nado
+https://github.com/MaksimVelichko/ono-tebe-nado-ad
